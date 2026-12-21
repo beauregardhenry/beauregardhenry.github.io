@@ -1,219 +1,151 @@
----
-layout: default
-run_analytics: assets/js/analytics.js
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sasquatch: software for tech-abuse advocates</title>
+  <meta name="description" content="Sasquatch is an independent software studio. We build open-source tools that help advocates and clinic staff find stalkerware and understand tech abuse.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#183428">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/cooperhewitt-heavy.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/charter_regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<div class="home">
-  <div class="full-hero hero-home">
-    <div class="hero-content">
-      <h1 style="font-family: swear"><strong>CODE DANGEROUSLY</strong></h1>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="./" aria-label="Sasquatch home">Sasquatch</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#isdi">ISDi</a></li>
+          <li><a href="#mississippi">Mississippi</a></li>
+          <li><a href="#how-we-work">How we work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="exit" href="https://www.google.com/search?q=weather" id="exit" rel="noreferrer">Leave this site<span class="exit-hint"> (Esc)</span></a>
     </div>
-  </div>
+  </header>
 
-  <div class="home-callout">
-    <h1 class="callout-title" style="font-family: cooperhewitt">The J. Beauregard Henry Story</h1>
-    <div class="callout-copy">
-      <h3>
-        Born in New Orleans, raised and educated in north Mi'sippi, and
-        transplanted to Denver. Forced to leave medical school and find work
-        from home because of
-        <a
-          href="https://ghr.nlm.nih.gov/condition/mccune-albright-syndrome"
-          target="_blank"
-          >McCune-Albright Syndrome</a
-        >
-        (required bi-lateral hip replacements). Surgeries went even better than
-        could be expected, so I am embracing the present and looking for a
-        career writing code. With a demonstrable history of achieving
-        excellence, I am rekindling an interest that I have held since high
-        school.
-      </h3>
-    </div>
-  </div>
-
-  <div class="home-section">
-    <h2 style="font-family: cooperhewitt">LET'S GET DOWN TO BUSINESS, SHALL WE?</h2>
-    <p>
-      I hope the CODE DANGEROUSLY made you laugh. I giggle every time I see it.
-      On a more serious note, though, I am interested in becoming a full stack
-      engineer. (This goal may change as I gain experience inside the industry.)
-      I am interested in and actively looking for a position that will challenge
-      me the way earning a Masters of Medical Science provided a challenge.
-      Conducting medical research required self-discipline and extraordinary
-      attention to detail, which could be taxing, but the reward was loving to
-      get up and go to work each morning not knowing what challenges the day
-      would present. Writing code in JavaScript, Ruby, or Go provides a similar
-      challenge. For more information, please take a look below, on my GitHub,
-      or on my CV.
-    </p>
-
-    <div class="bio-wrapper">
-      <div class="bio-box">
-        <img src="images/website.png" alt="Denver" />
-        <h3 style="font-family: obviously">My Website</h3>
-        <div class="bio-copy">
-          <p>
-            This webpage is both a testing ground and a showcase for learning
-            HTML and CSS. Bootstrap, React, and JavaScript features will be
-            added in the near future. The site is hosted on GitHub Pages, a
-            globally distributed and highly available managed hosting platform
-            with several benefits. First, I do not have to manage a server.
-            Second, the release process is very light weight. Third, anyone
-            viewing my site will get it quickly. Finally, in the event that a
-            regional data center goes down, my site will stay up.
-          </p>
-        </div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Software for the people who help survivors of tech abuse.</h1>
+        <p class="lede">Sasquatch is an independent software studio. Our tools help advocates, clinic staff and domestic-violence services find stalkerware, document what they find, and see what tech abuse looks like across a region. Everything we make is open source, and client data stays on the advocate’s own computer.</p>
+        <p class="actions">
+          <a class="button button-light" href="https://github.com/beauregardhenry/isdi/releases/latest">Get ISDi</a>
+          <a class="button button-ghost" href="#contact">Work with us</a>
+        </p>
       </div>
+    </section>
 
-      <div class="bio-box">
-        <img src="images/go.png" alt="Go Code" />
-        <h3 style="font-family: obviously">Cashier</h3>
-        <div class="bio-copy">
-          <p>
-            A standalone app written in Go. Go was chosen because it can be used
-            to create statically linked binaries that can run on Linux, Mac, and
-            Windows machines. This enables strangers to run my program without
-            having to learn how to compile a Go program from source code (yuck).
-            When I started the project I was sending plain text to the browser.
-            Then I started sending HTML to the browser and I didn't want ugly
-            HTML strings in my go files, so I created dedicated template files.
-            However, I didn't want to give up the convenience of my program
-            being a single file so I added a pre-build step to load those pesky
-            assets into a virtual file system inside the application. I enjoyed
-            writing the payment processor for
-            <a href="https://cloudflinger.com" target="_blank"
-              >Cloudflinger.com</a
-            >
-            because it allowed me to work on a full stack application. I am
-            finding that writing good code is like solving a difficult puzzle,
-            and each piece builds on the previous one(s).
-          </p>
+    <section class="project" id="isdi" aria-labelledby="isdi-title">
+      <div class="wrap project-grid">
+        <div class="project-text">
+          <h2 id="isdi-title">ISDi checks a phone for stalkerware</h2>
+          <p>Stalkerware lets someone watch the person who carries the phone: their messages, location and calls. ISDi checks an Android phone or iPhone for it. Clinic staff run it on a laptop with the client present and go through the results together.</p>
+          <h3>What it looks for</h3>
+          <ul class="findings">
+            <li><strong>Known stalkerware,</strong> by name and by signing certificate, from a community list synced every week. Matching the certificate catches copies that were renamed to dodge the list.</li>
+            <li><strong>Apps that hide and hold powers.</strong> On Android, an app from outside the store with no icon that can read the screen, notifications or act as device administrator. This check needs no list.</li>
+            <li><strong>Phone-wide control,</strong> such as supervision, configuration profiles, rooting and jailbreaks.</li>
+            <li><strong>Apps named to blend in.</strong> iPhone apps are shown by their home-screen name, the one the client knows.</li>
+          </ul>
+          <p>ISDi keeps a consultation record for each client, with a questionnaire, account checks, notes and screenshots, and prints a report with a take-home copy. Client data is encrypted on the laptop and every page needs a sign-in.</p>
+          <ul class="links">
+            <li><a href="https://github.com/beauregardhenry/isdi/releases/latest">Download the latest release</a></li>
+            <li><a href="https://github.com/beauregardhenry/isdi/blob/main/docs/STAFF_QUICKSTART.md">Quick start for advocates</a></li>
+            <li><a href="https://github.com/beauregardhenry/isdi/blob/main/DATA_PROTECTION.md">How client data is protected</a></li>
+            <li><a href="https://github.com/beauregardhenry/isdi/blob/main/COURT_RECORDS.md">Using ISDi records in court</a></li>
+          </ul>
+          <p class="note">ISDi is a maintained fork of the tool from <a href="https://www.usenix.org/conference/usenixsecurity19/presentation/havron">“Clinical Computer Security for Victims of Intimate Partner Violence”</a> (USENIX Security 2019). It also includes the consultation workflow of Sherloc, which it replaced.</p>
         </div>
-      </div>
 
-      <div class="bio-box">
-        <img src="images/research.png" alt="Fluorescent Biomarkers" />
-        <h3 style="font-family: obviously">Research</h3>
-        <div class="bio-copy">
-          <p>
-            I spent just over three years performing medical research. My
-            research focused on how tissues in the heart changed following a
-            heart attack, with an emphasis on understanding scar formation. Scar
-            tissues are rigid and inflexible, which stresses healthy tissue
-            while it tries to compensate for the dead tissue which is lost as
-            the result of a heart attack. If we can understand the process of
-            scar formation, we might be able to help the heart build a better,
-            more flexible, scar. <br /><br />
-            Related Skills: Critical Thinking, Problem Solving, Attention to
-            Detail, Reproducibility
-          </p>
+        <figure class="scorecard" aria-labelledby="scorecard-caption">
+          <p class="score"><span class="score-num">1,562</span> <span class="score-of">of 1,594</span></p>
+          <p class="score-label">known stalkerware samples matched in ISDi 1.13</p>
+          <div class="marks" id="marks" role="img" aria-label="1,594 marks, one per sample: 1,286 matched by package name, 276 matched only by signing certificate, 32 not matched."></div>
+          <ul class="legend">
+            <li><span class="key key-name" aria-hidden="true"></span>1,286 matched by package name</li>
+            <li><span class="key key-cert" aria-hidden="true"></span>276 matched only by certificate, after being renamed</li>
+            <li><span class="key key-miss" aria-hidden="true"></span>32 not matched</li>
+          </ul>
+          <figcaption id="scorecard-caption">Each mark is one sample. The 32 misses each use their own random name and key, which no list can match; the checks for hidden apps and their powers are there for those. The samples and the list come from the same project, so this measures matching, not the discovery of new apps. All 615 listed packages and 473 listed certificates are matched. <a href="https://github.com/beauregardhenry/isdi/releases/latest">Read the full scorecard</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="project project-alt" id="mississippi" aria-labelledby="ms-title">
+      <div class="wrap">
+        <div class="project-text">
+          <h2 id="ms-title">Tech-abuse patterns in Mississippi</h2>
+          <p>A nonprofit project with domestic-violence advocates in rural Mississippi. The dashboard shows an aggregate, de-identified picture of tech abuse across shelters and clinics. It is not a case file: no individual survivor appears in it, and small counts are hidden so no one can be picked out.</p>
         </div>
-      </div>
-
-      <div class="bio-box">
-        <img src="images/journals.png" alt="A Stack of Journals" />
-        <h3 style="font-family: obviously">Publications</h3>
-        <div class="bio-copy">
-          <ul class="social-list">
-            <li>
-              <a
-                href="https://www.ncbi.nlm.nih.gov/pubmed/?term=26825554"
-                target="_blank"
-                ><strong
-                  >Temporal Neutrophil Polarization Following Myocardial
-                  Infarction</strong
-                ></a
-              >
-            </li>
-            <li>
-              <p>
-                Co-authored the first study to report the presence of two
-                different neutrophil phenotypes in infarct tissue.
-              </p>
-            </li>
-            <li>
-              <a
-                href="https://www.ncbi.nlm.nih.gov/pubmed/?term=27521418"
-                target="_blank"
-                ><strong
-                  >Defining the Sham Environment for Post-Myocardial Infarction
-                  Studies in Mice</strong
-                ></a
-              >
-            </li>
-            <li>
-              <p>
-                Sham surgery requirements for publication are costly and
-                outdated; they should be eliminated.
-              </p>
-            </li>
-            <li>
-              <a
-                href="https://onlinelibrary.wiley.com/doi/pdf/10.1002/9781118384824.fmatter"
-                target="_blank"
-                ><strong>Cosmeceuticals and Cosmetic Practice</strong></a
-              >
-            </li>
-            <li>
-              <p>
-                Because I am an English major, Dr. Farris asked me to proofread
-                and edit her manuscript. She acknowledged my contribution in the
-                last sentence of the Preface, which is linked here.
-              </p>
-            </li>
+        <table class="questions">
+          <caption>Every chart on the dashboard answers one of three questions.</caption>
+          <thead>
+            <tr><th scope="col">For</th><th scope="col">The question</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">The state coalition</th><td>Which kinds of tech abuse are rising, and where is there no support?</td></tr>
+            <tr><th scope="row">Funders</th><td>How many advocates can now handle tech-abuse cases, and how fast do survivors get a safety plan?</td></tr>
+            <tr><th scope="row">Legislators</th><td>What does tech abuse look like in Mississippi, in numbers that can support a bill?</td></tr>
+          </tbody>
+        </table>
+        <div class="project-text">
+          <p>The first version is built and tested on synthetic data only. Real data will be added only with partner sign-off and a confidentiality review. We’re looking for shelters and clinics in Mississippi to shape what comes next.</p>
+          <ul class="links">
+            <li><a href="https://github.com/beauregardhenry/tech-abuse-patterns-ms">See the project on GitHub</a></li>
+            <li><a href="#contact">Become a partner</a></li>
           </ul>
         </div>
       </div>
+    </section>
 
-      <div class="bio-box">
-        <img src="images/books.png" alt="Books" />
-        <h3 style="font-family: obviously">Reading List</h3>
-        <div class="bio-copy">
-          <ul class="social-list">
-            <li><span class="label">Don Quixote</span></li>
-            <li><span class="label">Jesus' Son</span></li>
-            <li><span class="label">Kitchen Confidential</span></li>
-            <li>
-              <span class="label"
-                >Zen and the Art of Motorcycle Maintenance</span
-              >
-            </li>
-            <li><span class="label">Zen Mind, Beginner Mind</span></li>
-            <li>
-              <span class="label"
-                >Practical Object Oriented Design in Ruby</span
-              >
-            </li>
-            <li><span class="label">Cracking the Coding Interview</span></li>
-            <li><span class="label">The Pragmatic Programmer</span></li>
-            <li><span class="label">Learn Ruby the Hard Way</span></li>
-            <li><span class="label">The Lean Startup</span></li>
-            <li><span class="label">Go in Action</span></li>
-          </ul>
-        </div>
+    <section class="principles" id="how-we-work" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How we work</h2>
+        <dl>
+          <div>
+            <dt>Client data stays put</dt>
+            <dd>Our tools run on the advocate’s own computer. Nothing about a client is sent to us or to anyone else.</dd>
+          </div>
+          <div>
+            <dt>Built in the open</dt>
+            <dd>The code is MIT licensed and public on GitHub, so any clinic or security reviewer can check what it does.</dd>
+          </div>
+          <div>
+            <dt>Small numbers stay hidden</dt>
+            <dd>Shared figures are suppressed and coarsened so that a count can’t be traced back to a person.</dd>
+          </div>
+          <div>
+            <dt>This site doesn’t watch you</dt>
+            <dd>No cookies, no analytics and nothing loaded from other servers. The fonts are served from here.</dd>
+          </div>
+        </dl>
       </div>
+    </section>
 
-      <div class="bio-box">
-        <img src="http://placekitten.com/g/400/400" alt="Kitten" />
-        <h3 style="font-family: obviously">HR Key Words</h3>
-        <div class="bio-copy">
-          <ul class="social-list">
-            <li><span class="label">Golang</span></li>
-            <li><span class="label">Stripe</span></li>
-            <li><span class="label">Forms</span></li>
-            <li><span class="label">Git</span></li>
-            <li><span class="label">Jekyll</span></li>
-            <li><span class="label">CSS</span></li>
-            <li><span class="label">HTML</span></li>
-            <li><span class="label">JS</span></li>
-            <li><span class="label">Linux</span></li>
-            <li><span class="label">Team Player</span></li>
-            <li><span class="label">Highly Motivated</span></li>
-            <li><span class="label">Self Starter</span></li>
-            <li><span class="label">People Person</span></li>
-          </ul>
-        </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Work with us</h2>
+        <p>If you run a tech-abuse clinic, a shelter or a state coalition and want help with ISDi or the Mississippi dashboard, write to us.</p>
+        <p><a class="email" href="mailto:hello@withsasquatch.com">hello@withsasquatch.com</a></p>
+        <p class="note">If you are in danger, call 911. The National Domestic Violence Hotline is available any time at 1-800-799-7233, or text START to 88788.</p>
       </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 Sasquatch</p>
+      <p><a href="https://github.com/beauregardhenry">GitHub</a></p>
     </div>
-  </div>
-</div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>
