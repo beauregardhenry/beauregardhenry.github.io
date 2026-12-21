@@ -190,7 +190,7 @@ figcaption a { color: inherit; }
   nav a { font-size: 1.05rem; }
 }
 /* The jacket's chest stripe: navy yoke into red, orange, yellow and sky, meeting in a V. */
-.chevron { display: block; width: 100%; height: clamp(4.5rem, 9vw, 8rem); margin-top: -1px; background: var(--navy); }
+.chevron { display: block; width: 100%; height: clamp(6.2rem, 12.4vw, 11rem); margin-top: -1px; background: var(--navy); }
 
 /* Anchored sections land below the sticky masthead. */
 section[id] { scroll-margin-top: 4.5rem; }
