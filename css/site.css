@@ -189,9 +189,14 @@ figcaption a { color: inherit; }
   .exit-hint { display: none; }
   nav ul { gap: 0.25rem 1rem; }
   nav a { font-size: 1.05rem; }
+  .wordmark { font-size: 1.2rem; }
+  .exit { padding: 0.45rem 0.7rem; }
 }
 /* The jacket's chest stripe: navy yoke into red, orange, yellow and sky, meeting in a V. */
 .chevron { display: block; width: 100%; height: clamp(6.2rem, 12.4vw, 11rem); margin-top: -1px; background: var(--navy); }
+/* The same stripe again, from the page body into the contact band. */
+.chevron-contact { margin-top: 0; margin-bottom: -1px; background: var(--sky-deep); }
+.principles { padding-bottom: clamp(2rem, 5vw, 4rem); }
 
 /* Anchored sections land below the sticky masthead. */
 section[id] { scroll-margin-top: 4.5rem; }
