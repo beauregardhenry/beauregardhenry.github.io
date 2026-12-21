@@ -45,8 +45,8 @@ body {
 }
 
 h3, dt, nav, .button, .exit, .links, .score-of, .score-label, .legend, caption, th { font-family: var(--sans); }
-h1, h2, .wordmark, .score-num { font-family: var(--display); font-weight: 600; }
-.contact .email { font-family: var(--sans); font-weight: 700; }
+h1, h2, .score-num { font-family: var(--display); font-weight: 600; }
+.contact .email, .wordmark { font-family: var(--sans); font-weight: 700; }
 p, .findings li, dd { font-family: var(--text); }
 .lede, .note, figcaption, .questions td { font-family: var(--serif); }
 .footer { font-family: var(--mono); }
@@ -68,7 +68,8 @@ a:hover { color: var(--navy); text-decoration-thickness: 2px; }
 /* Masthead sits on the hero's colour so the top of the page reads as one block. */
 .masthead { background: var(--navy); color: #fff; position: sticky; top: 0; z-index: 10; }
 .masthead-inner { display: flex; align-items: center; gap: 0.75rem 2rem; padding: 0.9rem 0; flex-wrap: wrap; }
-.wordmark { color: #fff; text-decoration: none; font-size: 1.3rem; text-transform: uppercase; }
+/* Degular, not Compadre: the wordmark keeps its mixed case. */
+.wordmark { color: #fff; text-decoration: none; font-size: 1.5rem; }
 .wordmark:hover { color: var(--yellow); }
 nav { margin-right: auto; }
 nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0; padding: 0; }
